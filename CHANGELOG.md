@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-09
+
+Account Kit adds the opt-in `@kevinjohn/adonisjs-account-kit/middleware/stale_browser_session` router middleware and teaches `account-kit:setup` to recognise `accountKitSessionGuard`, top-level `const` bindings and imported providers (such as Masquerade's). Companion packages bump their Account Kit peer pin to `0.17.3`, and Starter Examples updates to the new releases and switches its browser apps to the package middleware.
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.17.3`
+  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.10.3`
+  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.10.3`
+  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.12.2`
+  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.3`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.23.2`
+
 ## 2026-12-07
 
 Align suite tooling and build scripts, add optional TypeScript peers where missing, and cover Origin Guard's exported config and middleware types with assertions. Lucid 22's independent host requirement remains Luxon `^3.4.4`; suite packages preserve their broader `^3.0.0` peer floor. Starter Examples updates repository tooling only; its sample applications do not pin these suite releases.

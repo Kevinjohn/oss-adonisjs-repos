@@ -2,11 +2,11 @@
 
 This is just a README to link to my other repos.
 
-- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.17.2`
-  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.10.2`
-  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.10.2`
-  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.12.1`
-  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.2`
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.17.3`
+  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.10.3`
+  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.10.3`
+  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.12.2`
+  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.3`
 - [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.10.1`
 - [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.2`
 - [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.2`
@@ -15,5 +15,5 @@ This is just a README to link to my other repos.
 
 ---
 
-- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.23.1`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.23.2`
 - [Code Conventions](https://github.com/Kevinjohn/oss-adonisjs-code-conventions) `v0.1.0`
