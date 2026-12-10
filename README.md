@@ -15,5 +15,5 @@ This is just a README to link to my other repos.
 
 ---
 
-- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.23.2`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.24.0`
 - [Code Conventions](https://github.com/Kevinjohn/oss-adonisjs-code-conventions) `v0.1.0`

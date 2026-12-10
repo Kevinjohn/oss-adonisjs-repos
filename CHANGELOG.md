@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (Starter Examples v0.24.0)
+
+Starter Examples adds a Day-N adoption guide (`docs/cookbook/adopt-in-existing-app.md`) and a clean, production-safe `starters/inertia-react` template for `pnpm create adonisjs@latest my-app -K=github:Kevinjohn/oss-adonisjs-starter-examples/starters/inertia-react#v0.24.0`, verified end-to-end in CI.
+
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.24.0`
+
 ## 2026-12-09
 
 Account Kit adds the opt-in `@kevinjohn/adonisjs-account-kit/middleware/stale_browser_session` router middleware and teaches `account-kit:setup` to recognise `accountKitSessionGuard`, top-level `const` bindings and imported providers (such as Masquerade's). Companion packages bump their Account Kit peer pin to `0.17.3`, and Starter Examples updates to the new releases and switches its browser apps to the package middleware.
