@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 (Audit Log v0.2.1)
+
+Publishes `@kevinjohn/adonisjs-audit-log` (`v0.1.0` -> `v0.2.0` -> `v0.2.1`) for explicit, transactional security and domain audit logging on AdonisJS 7 + Lucid (SQLite and PostgreSQL 16), including keyset `list({ order: 'asc' | 'desc' })`, bounded-memory `iterate()`, `audit-log:export` NDJSON CLI, `audit-log:prune`, zero-coupling structural suite adapters, and end-to-end integration in `oss-adonisjs-starter-examples` (`apps/api`).
+
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.1`
+
 ## 2026-12-09 (Starter Examples v0.24.0)
 
 Starter Examples adds a Day-N adoption guide (`docs/cookbook/adopt-in-existing-app.md`) and a clean, production-safe `starters/inertia-react` template for `pnpm create adonisjs@latest my-app -K=github:Kevinjohn/oss-adonisjs-starter-examples/starters/inertia-react#v0.24.0`, verified end-to-end in CI.

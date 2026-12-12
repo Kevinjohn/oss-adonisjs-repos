@@ -7,6 +7,7 @@ This is just a README to link to my other repos.
   - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.10.3`
   - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.12.2`
   - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.3`
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.1`
 - [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.10.1`
 - [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.2`
 - [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.2`
