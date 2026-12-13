@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 (Audit Log v0.2.2 & Starter Examples v0.26.0)
+
+Tags baseline releases across both repositories: `@kevinjohn/adonisjs-audit-log` `v0.2.2` (updating the bundled `README.md` with dynamic `services/main` imports inside `config/*.ts` hooks and cookbook links) and `oss-adonisjs-starter-examples` `v0.26.0` (wiring Audit Log `v0.2.2` across all four runnable example apps with a sourced cookbook and PostgreSQL 16 + SQLite CI verification).
+
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.2`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.0`
+
 ## 2026-12-12 (Audit Log v0.2.1)
 
 Publishes `@kevinjohn/adonisjs-audit-log` (`v0.1.0` -> `v0.2.0` -> `v0.2.1`) for explicit, transactional security and domain audit logging on AdonisJS 7 + Lucid (SQLite and PostgreSQL 16), including keyset `list({ order: 'asc' | 'desc' })`, bounded-memory `iterate()`, `audit-log:export` NDJSON CLI, `audit-log:prune`, zero-coupling structural suite adapters, and end-to-end integration in `oss-adonisjs-starter-examples` (`apps/api`).
