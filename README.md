@@ -10,7 +10,7 @@ This is just a README to link to my other repos.
 - [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.2`
 - [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.1`
 - [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.4`
-- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.3`
+- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.4`
 - [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.2`
 - [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.2`
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 (Lucid Soft Delete v0.9.4)
+
+Update the suite index to [Lucid Soft Delete v0.9.4](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete/releases/tag/v0.9.4). This patch removes six example migration declarations from the release archive. The public API and runtime behaviour are unchanged.
+
 ## 2026-12-13 (Audit Log v0.2.2 & Starter Examples v0.26.0)
 
 Tags baseline releases across both repositories: `@kevinjohn/adonisjs-audit-log` `v0.2.2` (updating the bundled `README.md` with dynamic `services/main` imports inside `config/*.ts` hooks and cookbook links) and `oss-adonisjs-starter-examples` `v0.26.0` (wiring Audit Log `v0.2.2` across all four runnable example apps with a sourced cookbook and PostgreSQL 16 + SQLite CI verification).
