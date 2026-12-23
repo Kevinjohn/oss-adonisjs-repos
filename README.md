@@ -1,6 +1,6 @@
 # oss-adonisjs-repos
 
-This is just a README to link to my other repos.
+This is just a README to link to my other repos. See the [Roadmap](ROADMAP.md) and [Changelog](CHANGELOG.md).
 
 - [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.17.5`
   - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.10.5`
