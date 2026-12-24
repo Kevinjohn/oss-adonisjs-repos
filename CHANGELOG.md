@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-12-24 — Node.js 24.11.1 floor and documentation patches
+
+No new features and no public API changes. Third-party peer floors are unchanged.
+
+- **Node.js floor:** All 11 packages and the starters now require Node.js 24.11.1 or later.
+- **Documentation:** Setup, operations and contributor guides state the exact Node.js floor, and the Confirm Action with Password README links to its contributing and security guides again.
+- **Starters:** The example apps and the Inertia React starter use the new package versions, and the React and Vue apps move to Inertia 3.11 and the Tuyau 1.3 helpers.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.17.6`
+  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.10.6`
+  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.10.6`
+  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.13.3`
+  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.6`
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.4`
+- [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.3`
+- [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.6`
+- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.6`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.4`
+- [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.4`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.2`
+
 ## 2026-12-17 — Package and starter patches
 
 No new features, no public API changes, and no consumer peer-floor bumps.
