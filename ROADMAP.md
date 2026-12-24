@@ -34,7 +34,7 @@ checks). Packages not named in a milestone below move with the suite.
 - Trial the ready baseline upgrades in
   [#27](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/27) (`pnpm 12`, TypeScript 6 in
   package `devDependencies` keeping `^5.9.3 || ^6.0.3`, Node 26 CI leg keeping
-  `engines.node >= 24.0.0`) and retire `#11` workarounds if upstream `typedoc` / `test-exclude`
+  `engines.node >= 24.11.1`) and retire `#11` workarounds if upstream `typedoc` / `test-exclude`
   support has landed ([#11](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/11)).
 - Verify first-party peer ranges (`PKG-7`,
   [#29](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/29)) across `Access Control`,
