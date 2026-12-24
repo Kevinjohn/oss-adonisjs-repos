@@ -1,11 +1,10 @@
 # Changelog
 
-## 2026-12-24 — Node.js 24.11.1 floor and documentation patches
+## 2026-12-24 — Node.js 24.11.1 floor
 
 No new features and no public API changes. Third-party peer floors are unchanged.
 
 - **Node.js floor:** All 11 packages and the starters now require Node.js 24.11.1 or later.
-- **Documentation:** Setup, operations and contributor guides state the exact Node.js floor, and the Confirm Action with Password README links to its contributing and security guides again.
 - **Starters:** The example apps and the Inertia React starter use the new package versions, and the React and Vue apps move to Inertia 3.11 and the Tuyau 1.3 helpers.
 
 **Releases**
