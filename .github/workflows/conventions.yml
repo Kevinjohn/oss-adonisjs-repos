@@ -17,4 +17,4 @@ concurrency:
 jobs:
   conventions:
     if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
-    uses: Kevinjohn/oss-adonisjs-code-conventions/.github/workflows/verify.yml@b675151d13d294e95d9ac1cb46d9858ddd73913e
+    uses: Kevinjohn/oss-adonisjs-code-conventions/.github/workflows/verify.yml@01942b46996926fbc9a2a3b742f81f3cf4ac40ac

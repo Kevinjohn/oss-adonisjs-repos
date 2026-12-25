@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-25 — Lucid Scoped Models initial release
+
+- **Lucid Scoped Models:** Added `@kevinjohn/adonisjs-lucid-scoped-models` for fail-closed tenant and workspace scope isolation on AdonisJS 7 Lucid models, hardened raw Lucid query builders, and idempotent SQLite / PostgreSQL schema constraints.
+
+**Releases**
+
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.0`
+
 ## 2026-12-25 — Simple Spreadsheet and Upload Guard initial releases
 
 - **Simple Spreadsheet:** Added `@kevinjohn/adonisjs-simple-spreadsheet` for streaming, bounded, formula-safe CSV reading, pull-driven HTTP download writing, and declarative dry-run importing on AdonisJS 7.
