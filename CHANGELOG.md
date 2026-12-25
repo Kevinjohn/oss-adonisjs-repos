@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-25 — Simple Spreadsheet and Upload Guard initial releases
+
+- **Simple Spreadsheet:** Added `@kevinjohn/adonisjs-simple-spreadsheet` for streaming, bounded, formula-safe CSV reading, pull-driven HTTP download writing, and declarative dry-run importing on AdonisJS 7.
+- **Upload Guard:** Added `@kevinjohn/adonisjs-upload-guard` for post-auth bounded multipart intake, magic-byte and full-stream UTF-8 verification, Slowloris protection, private temp-file cleanup, and optional transaction-safe single-use staging on AdonisJS 7 (SQLite and PostgreSQL 16).
+
+**Releases**
+
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.1.0`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.0`
+
 ## 2026-12-24 — Node.js 24.11.1 floor
 
 No new features and no public API changes. Third-party peer floors are unchanged.
