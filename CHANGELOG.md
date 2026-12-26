@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-26 — Scoped invitations, admissions and membership lookup
+
+No changes to third-party peer floors. Account Admission, Access Control and Confirm Action with Password require Account Kit `v0.18.0` exactly, and Masquerade requires it when used with Account Kit. Upgrade them together.
+
+- **Account Kit:** `invitations.inspect` returns the invitation's `scope`, and `invitations.resend` and `invitations.revoke` accept an optional `scope` the invitation must belong to. The wider inspect result can affect test doubles and strict generated clients.
+- **Account Admission:** Decisions and listing accept an optional `scope` that reaches the approval policy, and `authorize.filterList` filters each listed batch.
+- **Access Control:** `memberships.listScopesForUser` returns the scopes a user belongs to, with optional status, role and permission filters.
+- **Tests:** Audit Log, Request Deduplication and Origin Guard ship unchanged code with wider test coverage. Confirm Action with Password, Masquerade and the starters also gain tests.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.18.0`
+  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.11.0`
+  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.11.0`
+  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.13.4`
+  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.13.7`
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.5`
+- [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.4`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.5`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.3`
+
 ## 2026-12-25 — Lucid Scoped Models initial release
 
 - **Lucid Scoped Models:** Added `@kevinjohn/adonisjs-lucid-scoped-models` for fail-closed tenant and workspace scope isolation on AdonisJS 7 Lucid models, hardened raw Lucid query builders, and idempotent SQLite / PostgreSQL schema constraints.
