@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-26 — First releases of three packages
+
+Lucid Scoped Models, Simple Spreadsheet and Upload Guard can now be installed from GitHub releases. The index listed them at `v0.1.0`, which was never published, so their first release is `v0.1.1`. None of them depends on another package in the suite.
+
+- **Lucid Scoped Models:** Lucid models, raw queries and database triggers that refuse to run without an explicit tenant or workspace scope.
+- **Simple Spreadsheet:** Streaming CSV reading, writing and importing with formula-injection protection. The importer rejects rows whose values have shifted out of their columns, and files that contain NUL bytes.
+- **Upload Guard:** Bounded, content-checked multipart uploads with optional single-use staging on SQLite or PostgreSQL.
+
+**Releases**
+
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.1`
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.1.1`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.1`
+
 ## 2026-12-26 — Scoped invitations, admissions and membership lookup
 
 No changes to third-party peer floors. Account Admission, Access Control and Confirm Action with Password require Account Kit `v0.18.0` exactly, and Masquerade requires it when used with Account Kit. Upgrade them together.

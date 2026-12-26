@@ -10,12 +10,12 @@ This is just a README to link to my other repos. See the [Roadmap](ROADMAP.md) a
 - [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.5`
 - [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.4`
 - [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.6`
-- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.0`
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.1`
 - [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.6`
 - [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.5`
-- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.1.0`
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.1.1`
 - [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.4`
-- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.0`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.1`
 
 ---
 
