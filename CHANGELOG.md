@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-27 — Excel workbooks in Simple Spreadsheet
+
+- **Simple Spreadsheet:** Reads, writes and imports `.xlsx` workbooks as well as CSV. Existing importers now accept `.xlsx` files too; set `formats: ['csv']` to keep refusing them.
+
+**Releases**
+
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.2.1`
+
 ## 2026-12-26 — First releases of three packages
 
 Lucid Scoped Models, Simple Spreadsheet and Upload Guard can now be installed from GitHub releases. The index listed them at `v0.1.0`, which was never published, so their first release is `v0.1.1`. None of them depends on another package in the suite.
