@@ -4,9 +4,16 @@ A lightweight, fortnightly signpost for the `oss-adonisjs-*` suite starting w/c 
 including deferred work. Not a schedule or commitment — just a working order of priorities that can
 shift as needed.
 
-All 11 AdonisJS 7 packages are currently published on `0.x` (`pnpm@11.29.1`, SQLite + PostgreSQL 16
-coverage where applicable, VitePress + TypeDoc sites, and automated fleet / release-readiness
+All 14 AdonisJS 7 packages are currently published on `0.x` (`pnpm@11.29.1`, SQLite + PostgreSQL 16
+coverage where applicable, TypeDoc API references, and automated fleet / release-readiness
 checks). Packages not named in a milestone below move with the suite.
+
+## Documentation sites
+
+Move the 14 package sites to Astro Starlight with local search, page feedback and downloadable
+HTML. Keep the existing GitHub Pages addresses and generated TypeDoc references. This replaces
+the VitePress 2 upgrade in [#27](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/27).
+Starter Examples publishes its cookbook as repository Markdown.
 
 ## w/c 4 January 2027 · Cross-package hardening and starter tidy-up
 
@@ -43,7 +50,7 @@ checks). Packages not named in a milestone below move with the suite.
 
 ## w/c 15 February 2027 · Unified ecosystem docs portal
 
-- Deliver [#8](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/8): bring all 11 package
+- Deliver [#8](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/8): bring all 14 package
   guides, cookbooks, generated API references, and Starter Examples into one version-synchronised
   portal with shared search.
 - Ship the interactive stack configurator (`api`, `hypermedia`, `inertia-vue`, `inertia-react`) and
@@ -59,8 +66,8 @@ checks). Packages not named in a milestone below move with the suite.
   `DECISIONS.md`).
 - _Deferred:_ Evaluate reporting Account Kit operations to the `adonisjs-server-stats` debug
   toolbar ([#1118](https://github.com/Kevinjohn/oss-adonisjs-account-kit/issues/1118)).
-- _Upstream-gated:_ Check readiness for TypeScript 7 (`tsgo`), stable VitePress 2 (or Astro
-  Starlight), and retiring any remaining `minimatch 11` workarounds
+- _Upstream-gated:_ Check readiness for TypeScript 7 (`tsgo`) and retire any remaining
+  `minimatch 11` workarounds
   ([#27](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/27),
   [#11](https://github.com/Kevinjohn/oss-adonisjs-repos/issues/11)).
 
