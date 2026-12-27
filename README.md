@@ -13,7 +13,7 @@ This is just a README to link to my other repos. See the [Roadmap](ROADMAP.md) a
 - [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.1`
 - [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.6`
 - [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.5`
-- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.1.1`
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.2.1`
 - [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.4`
 - [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.1`
 
