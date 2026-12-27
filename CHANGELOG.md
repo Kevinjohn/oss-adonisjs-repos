@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-27 — Approval callbacks, a masquerade bar and safer invitations
+
+No changes to third-party peer floors. Account Admission, Access Control and Confirm Action with Password require Account Kit `v0.18.1` exactly, and Masquerade requires it when used with Account Kit. Upgrade them together.
+
+- **Account Kit:** Accepting an invitation no longer deadlocks on PostgreSQL or MySQL with its inviter's other actions, apart from someone who first invites the address while the acceptance runs. A social sign-in is refused when its identity is linked or unlinked while it is running.
+- **Account Admission:** `approve` accepts `onApprovedTransaction`, which writes application rows, such as a company membership, in the approval's transaction.
+- **Masquerade:** A masquerade bar appears by default on signed-in HTML pages while someone is masquerading. Applications that already render their own banner should set `bar: false`.
+- **Access Control and Confirm Action with Password:** Move to the new Account Kit without other changes to the package code.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.18.1`
+  - [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.11.1`
+  - [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.12.0`
+  - [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.13.5`
+  - [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.14.0`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.4`
+
 ## 2026-12-27 — Excel workbooks in Simple Spreadsheet
 
 - **Simple Spreadsheet:** Reads, writes and imports `.xlsx` workbooks as well as CSV. Existing importers now accept `.xlsx` files too; set `formats: ['csv']` to keep refusing them.
