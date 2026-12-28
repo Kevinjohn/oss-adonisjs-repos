@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-28 — Checked booleans, pruning from code and proxy trust settings
+
+No changes to peer requirements. Masquerade still requires Account Kit `v0.18.1` when used with it. An application with its own `MasqueradeRuntime` subclass must add a `prune` method.
+
+- **Lucid Checked Columns:** `booleanColumn` keeps a nullable boolean the same on SQLite and PostgreSQL, and refuses any other value.
+- **Masquerade:** `runtime.prune()` runs the `masquerade:prune` housekeeping pass from application code.
+- **Origin Guard:** `parseProxyTrust` and `createTrustProxy` turn an operator's setting into AdonisJS's `trustProxy` option.
+- **Starter Examples:** Use the new releases.
+
+**Releases**
+
+- [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.8.0`
+- [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.15.0`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.9.0`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.6`
+
 ## 2026-12-28 — Every package released with its new documentation site
 
 No upgrade steps. The published package code is unchanged.
