@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-28 — Every package released with its new documentation site
+
+No upgrade steps. The published package code is unchanged.
+
+- **Eight packages:** Patch releases that include the move of the guides and API reference to Astro Starlight.
+- **Starter Examples:** Use the new patch releases.
+
+**Releases**
+
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.6`
+- [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.5`
+- [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.7.7`
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.2`
+- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.7`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.8.6`
+- [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.5`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.2`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.5`
+
 ## 2026-12-27 — Approval callbacks, a masquerade bar and safer invitations
 
 No changes to third-party peer floors. Account Admission, Access Control and Confirm Action with Password require Account Kit `v0.18.1` exactly, and Masquerade requires it when used with Account Kit. Upgrade them together.
