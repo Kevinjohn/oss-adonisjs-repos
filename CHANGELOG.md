@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-29 — Account Kit and companion package patches
+
+Upgrade Account Kit to `v0.18.2` alongside Access Control, Account Admission and Confirm Action with Password. Masquerade also requires this exact version when its Account Kit integration is installed.
+
+- **Packages** remove unused example code and development dependencies. Simple Spreadsheet tests now exercise the existing VineJS dependency floor.
+- **Starter Examples** demonstrates automatic and custom Masquerade bars in Hypermedia. The API example tests both authentication strategies separately.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.18.2`
+- [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.11.2`
+- [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.12.1`
+- [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.13.6`
+- [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.15.1`
+- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.8`
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.2.2`
+- [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.6`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.3`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.26.7`
+
 ## 2026-12-28 — Checked booleans, pruning from code and proxy trust settings
 
 No changes to peer requirements. Masquerade still requires Account Kit `v0.18.1` when used with it. An application with its own `MasqueradeRuntime` subclass must add a `prune` method.
