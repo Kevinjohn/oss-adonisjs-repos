@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01 — Simple Spreadsheet v0.2.4
+
+[Simple Spreadsheet v0.2.4](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet/releases/tag/v0.2.4)
+adds two optional CSV importer settings: `rejectExtraCells` refuses rows wider than the header, and
+`skipQuotedBlankRows` skips blank rows whose cells are quoted.
+
 ## 2027-01-01 — Lucid Scoped Models v0.1.4
 
 [Lucid Scoped Models v0.1.4](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models/releases/tag/v0.1.4)
