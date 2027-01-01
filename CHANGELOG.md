@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01 — Lucid Scoped Models v0.1.4
+
+[Lucid Scoped Models v0.1.4](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models/releases/tag/v0.1.4)
+binds the persisted scope once on instance updates and deletes while retaining filters for inner scope columns.
+
 ## 2026-12-31 — Account Kit and companion package patches
 
 Upgrade Account Kit to `v0.18.3` together with Access Control, Account Admission and Confirm Action with Password. Masquerade requires the same Account Kit version when its optional integration is installed.

@@ -10,7 +10,7 @@ This is just a README to link to my other repos. See the [Roadmap](ROADMAP.md) a
 - [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.7`
 - [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.11.6`
 - [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.8.1`
-- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.3`
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.4`
 - [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.9`
 - [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.9.1`
 - [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.2.3`
