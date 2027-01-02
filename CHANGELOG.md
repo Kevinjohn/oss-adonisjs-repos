@@ -1,5 +1,26 @@
 # Changelog
 
+## 2027-01-01 — One error format, batch lookups and manual invitation links
+
+Upgrade Account Kit to `v0.19.0` together with Access Control, Account Admission and Confirm Action with Password. Masquerade requires the same Account Kit version when its optional integration is installed.
+
+- **Breaking:** Account Admission, Confirm Action with Password, Origin Guard and Request Deduplication answer refusals with `{ errors: [{ code, message }] }` and `Cache-Control: no-store`. They no longer use the application's status pages. Update clients that read Origin Guard's old `error` field.
+- **Account Kit** reads several accounts at once with `users.findByIds`, and returns an invitation link instead of emailing it with `{ deliver: 'manual' }`.
+- **Access Control** reads the memberships of several users at once with `memberships.listForUsers`.
+- **Account Admission** decides several users at once with `evaluateUsers`, and runs application work in the gate's transaction with `withAdmitted`.
+- **Starter Examples** split their routes by area.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.19.0`
+- [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.12.0`
+- [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.13.0`
+- [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.14.0`
+- [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.15.3`
+- [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.12.0`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.10.0`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.27.0`
+
 ## 2027-01-01 — Simple Spreadsheet v0.2.4
 
 [Simple Spreadsheet v0.2.4](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet/releases/tag/v0.2.4)
