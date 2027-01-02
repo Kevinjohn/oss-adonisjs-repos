@@ -1,5 +1,13 @@
 # Changelog
 
+## 2027-01-02 — Starter Examples v0.28.0
+
+[Starter Examples v0.28.0](https://github.com/Kevinjohn/oss-adonisjs-starter-examples/releases/tag/v0.28.0)
+lets the framework name every controller route in the example apps. If you copied one, its
+[changelog](https://github.com/Kevinjohn/oss-adonisjs-starter-examples/blob/v0.28.0/CHANGELOG.md#v0280)
+lists the renamed routes and the two settings that must change with them. Package versions are
+unchanged.
+
 ## 2027-01-01 — One error format, batch lookups and manual invitation links
 
 Upgrade Account Kit to `v0.19.0` together with Access Control, Account Admission and Confirm Action with Password. Masquerade requires the same Account Kit version when its optional integration is installed.

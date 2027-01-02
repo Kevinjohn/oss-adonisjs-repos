@@ -19,5 +19,5 @@ This is just a README to link to my other repos. See the [Roadmap](ROADMAP.md) a
 
 ---
 
-- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.27.0`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.28.0`
 - [Code Conventions](https://github.com/Kevinjohn/oss-adonisjs-code-conventions) `v0.1.0`
