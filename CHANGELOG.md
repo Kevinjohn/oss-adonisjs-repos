@@ -1,5 +1,29 @@
 # Changelog
 
+## 2027-01-02 — Patch releases for the minimatch and glob advisories
+
+Every package and the Starter Examples have a patch release. The packages now build and test with `minimatch` 11.0.33 and `glob` 15.0.21, which clears the advisories published on 30 and 31 December 2026. Applications never installed either one through these packages, and the published code is unchanged.
+
+Upgrade Account Kit to `v0.19.1` together with Access Control, Account Admission and Confirm Action with Password. Masquerade requires the same Account Kit version when its optional integration is installed.
+
+**Releases**
+
+- [Account Kit](https://github.com/Kevinjohn/oss-adonisjs-account-kit) `v0.19.1`
+- [Access Control](https://github.com/Kevinjohn/oss-adonisjs-access-control) `v0.12.1`
+- [Account Admission](https://github.com/Kevinjohn/oss-adonisjs-account-admission) `v0.13.1`
+- [Confirm Action with Password](https://github.com/Kevinjohn/oss-adonisjs-confirm-action-with-password) `v0.14.1`
+- [Masquerade](https://github.com/Kevinjohn/oss-adonisjs-masquerade) `v0.15.4`
+- [Audit Log](https://github.com/Kevinjohn/oss-adonisjs-audit-log) `v0.2.8`
+- [Request Deduplication](https://github.com/Kevinjohn/oss-adonisjs-duplicate-request-guard) `v0.12.1`
+- [Lucid Checked Columns](https://github.com/Kevinjohn/oss-adonisjs-lucid-checked-columns) `v0.8.2`
+- [Lucid Scoped Models](https://github.com/Kevinjohn/oss-adonisjs-lucid-scoped-models) `v0.1.5`
+- [Lucid Soft Delete](https://github.com/Kevinjohn/oss-adonisjs-lucid-soft-delete) `v0.9.10`
+- [Origin Guard](https://github.com/Kevinjohn/oss-adonisjs-origin-guard) `v0.10.1`
+- [Simple Spreadsheet](https://github.com/Kevinjohn/oss-adonisjs-simple-spreadsheet) `v0.2.5`
+- [SQLite Backup](https://github.com/Kevinjohn/oss-adonisjs-sqlite-backup) `v0.11.8`
+- [Upload Guard](https://github.com/Kevinjohn/oss-adonisjs-upload-guard) `v0.1.5`
+- [Starter Examples](https://github.com/Kevinjohn/oss-adonisjs-starter-examples) `v0.28.1`
+
 ## 2027-01-02 — Starter Examples v0.28.0
 
 [Starter Examples v0.28.0](https://github.com/Kevinjohn/oss-adonisjs-starter-examples/releases/tag/v0.28.0)
